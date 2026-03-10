@@ -18,7 +18,7 @@ I have used two EC2 instance of AMZ2 Linux. First one is the web server we will 
 ⦁	Test the website configuration
 1- Create IAM Roles for EC2-S3-CodeDeploy access.
 a - Create IAM Role for EC2 instance to access S3. Select EC2 as AWS service and assign AmazonS3FullAccess permission. Use any arbitrary name for the Role. I have used a name s3-ec2-full. This Role must be attached the EC2 instance (webserver) later.
- 
+  git push --set-upstream rbi master
 # yum install wget -y
 # wget https://aws-codedeploy-us-east-1.s3.amazonaws.com/latest/install
 # chmod +x install
