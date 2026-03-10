@@ -16,10 +16,8 @@ I have used two EC2 instance of AMZ2 Linux. First one is the web server we will 
 ⦁	Create Deployment Group to include web server
 ⦁	Create Deployment to push the code to the webserver
 ⦁	Test the website configuration
-Steps in Detail
 1- Create IAM Roles for EC2-S3-CodeDeploy access.
 a - Create IAM Role for EC2 instance to access S3. Select EC2 as AWS service and assign AmazonS3FullAccess permission. Use any arbitrary name for the Role. I have used a name s3-ec2-full. This Role must be attached the EC2 instance (webserver) later.
-b- Create another IAM Role for CodeDeploy access. Select CodeDeploy as AWS Service and assign AWSCodeDeployRole permission like below. I have assigned a name cdrole. This role must be used while the CodeDeploy deployment is configured in a later stage.
  
 2-Create IAM user account for developer
 a- Use the existing desktop/laptop or Launch a new EC2 instance. This is used by the Developer for the code creation and manual pushing of code to S3 bucket.
