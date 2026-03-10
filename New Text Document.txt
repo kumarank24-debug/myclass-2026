@@ -19,18 +19,6 @@ I have used two EC2 instance of AMZ2 Linux. First one is the web server we will 
 1- Create IAM Roles for EC2-S3-CodeDeploy access.
 a - Create IAM Role for EC2 instance to access S3. Select EC2 as AWS service and assign AmazonS3FullAccess permission. Use any arbitrary name for the Role. I have used a name s3-ec2-full. This Role must be attached the EC2 instance (webserver) later.
  
-2-Create IAM user account for developer
-a- Use the existing desktop/laptop or Launch a new EC2 instance. This is used by the Developer for the code creation and manual pushing of code to S3 bucket.
-b- Create an IAM user and assign programming access. He should be given AmazonS3FullAccess and AWSCodeDeployFullAccess permissions
-c - execute aws configure command on developer’s machine and install the access/secret keys.
-3- Install and prepare the CodeDeploy agent on webserver
-a- Launch the EC2 instance. This is used for deploying webserver with CodeDeploy.
-b-Create a Tag for the instance. The deployment group member ship for the EC2 instance is decided by this Tag. I have used AppName Tag with value SampleApp.
-c- open the port 80 for Security Group since it is a web server.
-d- Attach the Role s3-ec2-full to this instance.
-e - SSH to the Instance and su to root and execute the command below. This will download the CodeDeply agent software and install. Make sure the you don't change the directory during the process.
-# yum update
-# yum install ruby -y
 # yum install wget -y
 # wget https://aws-codedeploy-us-east-1.s3.amazonaws.com/latest/install
 # chmod +x install
