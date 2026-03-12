@@ -27,12 +27,7 @@ a - Create IAM Role for EC2 instance to access S3. Select EC2 as AWS service and
 4 - Create the code from Developer machine
 Note: you may copy the contents from this document to create code. scripts should be given execute permissions.
 a- SSH to developer machine.  I have su to root and a created a directory /root/deploy_dir
-b- Make sure that zip file of the of the code and its extracted directory   is kept inside the directory /root/deploy_dir. my application name is sampleapp.
-c-Let us visit the code now. The output shows a sampleapp directory which is extracted from the code sampleapp.zip
-[root@ip-172-30-0-178 deploy_dir]# ls
-sampleapp sampleapp.zip
-d-Listing all file and directories in the code
-[root@ip-172-30-0-178 deploy_dir]# ls -R
+
 .:
 sampleapp sampleapp.zip
 ./sampleapp:
